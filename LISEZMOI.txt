@@ -1,29 +1,33 @@
-Ô GAYOT v9.0 — APK AVEC IA QWEN3, PACK DE VIDÉOS EN TÉLÉCHARGEMENT
-==================================================================
+Ô GAYOT v9.1 — APK AVEC IA QWEN3, PACK DE VIDÉOS INCHANGÉ
+========================================================
 
 Contenu de cette version
-- O-Gayot-v9.0.apk   appli Android (APK debug signé, hors Play Store), Android 8
-                     minimum, version 9.0 (code de version 4). Le modèle d'IA
-                     Qwen3-0.6B est déjà dans l'appli, comme en v8.2.
-- 4 archives de vidéos (o-gayot-v8-videos-1/2/3.zip + o-gayot-v9-videos-4.zip),
-  à télécharger une seule fois depuis le jeu (voir plus bas).
+- O-Gayot-v9.1.apk   appli Android (APK debug signé, hors Play Store), Android 8
+                     minimum, version 9.1 (code de version 5). Le modèle d'IA
+                     Qwen3-0.6B est déjà dans l'appli, comme en v9.0.
 
-C'est une mise à jour de la v8.2. Tu peux l'installer par-dessus : même clé de
-signature, tes sauvegardes sont conservées.
+C'est une mise à jour de la v9.0. Tu peux l'installer par-dessus : même clé de
+signature, tes sauvegardes sont conservées. Tu peux aussi l'installer par-dessus
+la v8.2.
 
-Nouveautés
-- Fiche Personnage : 14 compétences en grille, avec des points à dépenser.
-- Coin fumeur : un nouveau lieu derrière le restaurant, avec ses pauses.
-- Jean sort du restaurant à certaines heures (fournisseur, banque) : le bureau n'a plus toujours un témoin.
-- Isabelle : nouvelles répliques, et elle te tutoie ou te vouvoie selon qui est là.
-- Onglet Équipe (dans la gestion du restaurant) : la fiche de chaque membre de l'équipe, avec ses actions.
-- Vidéos : clips du travail et du coin fumeur refaits, et un pack plus complet.
-- Affichage plus lisible : textes plus grands, carnet à onglets qui tient dans l'écran.
-- La saison dure 244 jours.
-- Nombreuses corrections de scènes, de bandeaux et de répliques.
+Nouveautés de la v9.1
+- Affichage plus lisible, surtout sur téléphone en paysage et en « Très grand ».
+- Dans les dialogues, le bouton « ▼ suite » est à côté du texte, plus dessus.
+- Quand une réplique ou des choix dépassent l'écran, le défilement est indiqué,
+  et aucune ligne n'est coupée au milieu.
+- L'en-tête du carnet tient mieux sur un petit écran (points à dépenser sur
+  une seule ligne).
+- Dans l'onglet Équipe, les noms et les boutons ne sont plus découpés en bord
+  d'écran.
+- Le mot de sécurité, dans l'écran du palier, reste bien collé à ses
+  guillemets.
+
+Le pack de vidéos ne change pas : ce sont toujours les 472 clips de la v9.0.
+Si tu as déjà téléchargé le pack dans la v9.0, tu n'as rien à retélécharger.
+L'appli le retrouve toute seule.
 
 1) INSTALLER L'APK SUR UN SAMSUNG
-- Télécharger O-Gayot-v9.0.apk (lien GitHub), puis l'ouvrir depuis « Mes fichiers »
+- Télécharger O-Gayot-v9.1.apk (lien GitHub), puis l'ouvrir depuis « Mes fichiers »
   (ou Chrome → Téléchargements).
 - Si Android le demande : autoriser « Installer des applis inconnues » pour
   Chrome / Mes fichiers. Si « Auto Blocker » (Paramètres → Sécurité et
@@ -32,16 +36,21 @@ Nouveautés
   détails » → « Installer quand même ».
 - Le jeu se lance en paysage, plein écran.
 - Sauvegardes : gardées dans l'appli. Elles disparaissent seulement si on
-  désinstalle l'appli ou si on vide ses données. Ne désinstalle pas la v8.2
-  avant : installe la v9.0 par-dessus.
+  désinstalle l'appli ou si on vide ses données. Ne désinstalle pas la v9.0
+  (ni la v8.2) avant : installe la v9.1 par-dessus.
 
-2) PACK DE VIDÉOS (téléchargement unique)
-- Dans le jeu : Carnet → Paramètres → « Pack de vidéos » → « Télécharger le pack ».
-  Wi-Fi conseillé.
-- Si tu avais déjà le pack de la v8.2 : le jeu ne télécharge que la nouvelle
-  partie (environ 94 Mo). Sinon, tout le pack (environ 476 Mo).
-- Rien à installer à la main : le pack se télécharge depuis l'appli. Les
-  archives sont aussi sur cette page, au cas où.
+2) PACK DE VIDÉOS (le même qu'en v9.0, pas de nouveau téléchargement)
+- Si le pack est déjà installé : rien à faire.
+- Sinon, dans le jeu : Carnet → Paramètres → « Pack de vidéos » →
+  « Télécharger le pack ». Wi-Fi conseillé. L'appli va chercher les fichiers
+  sur la page de la v9.0 (le pack n'a pas été recopié ici).
+- Si tu avais le pack de la v8.2 seulement : le jeu ne télécharge que la
+  partie 4 (environ 94 Mo). Sinon, tout le pack (environ 476 Mo).
+- Liens directs, inchangés :
+  https://github.com/Yanndom61/o-gayot-v8-livraison/releases/download/v9.0/o-gayot-v8-videos-1.zip
+  https://github.com/Yanndom61/o-gayot-v8-livraison/releases/download/v9.0/o-gayot-v8-videos-2.zip
+  https://github.com/Yanndom61/o-gayot-v8-livraison/releases/download/v9.0/o-gayot-v8-videos-3.zip
+  https://github.com/Yanndom61/o-gayot-v8-livraison/releases/download/v9.0/o-gayot-v9-videos-4.zip
 - Sans le pack, le jeu reste jouable avec les clips clés et les cinématiques animées.
 
 3) LIMITES
