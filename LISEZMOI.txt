@@ -1,59 +1,60 @@
-Ô GAYOT v9.1 — APK AVEC IA QWEN3, PACK DE VIDÉOS INCHANGÉ
-========================================================
+Ô GAYOT v9.2 — VIDÉOS DES PRATIQUES ET DES MOMENTS INTIMES CORRIGÉES
+=====================================================================
 
 Contenu de cette version
-- O-Gayot-v9.1.apk   appli Android (APK debug signé, hors Play Store), Android 8
-                     minimum, version 9.1 (code de version 5). Le modèle d'IA
-                     Qwen3-0.6B est déjà dans l'appli, comme en v9.0.
+- O-Gayot-v9.2.apk            appli Android (APK debug signé, hors Play Store),
+                              Android 8 minimum, version 9.2 (code de version 6).
+                              Le modèle d'IA Qwen3-0.6B est déjà dans l'appli.
+- o-gayot-v9-videos-5.zip     partie 5 du pack de vidéos : 30 clips refaits
+                              (environ 27,7 Mo). L'appli le télécharge toute seule.
+- manifeste-v9.2.json         liste et contrôle (taille, empreinte) des 30 clips refaits.
 
-C'est une mise à jour de la v9.0. Tu peux l'installer par-dessus : même clé de
-signature, tes sauvegardes sont conservées. Tu peux aussi l'installer par-dessus
-la v8.2.
+C'est une mise à jour de la v9.1 (ou 9.0, ou 8.2). Tu peux l'installer par-dessus :
+même clé de signature, tes sauvegardes sont conservées.
 
-Nouveautés de la v9.1
-- Affichage plus lisible, surtout sur téléphone en paysage et en « Très grand ».
-- Dans les dialogues, le bouton « ▼ suite » est à côté du texte, plus dessus.
-- Quand une réplique ou des choix dépassent l'écran, le défilement est indiqué,
-  et aucune ligne n'est coupée au milieu.
-- L'en-tête du carnet tient mieux sur un petit écran (points à dépenser sur
-  une seule ligne).
-- Dans l'onglet Équipe, les noms et les boutons ne sont plus découpés en bord
-  d'écran.
-- Le mot de sécurité, dans l'écran du palier, reste bien collé à ses
-  guillemets.
-
-Le pack de vidéos ne change pas : ce sont toujours les 472 clips de la v9.0.
-Si tu as déjà téléchargé le pack dans la v9.0, tu n'as rien à retélécharger.
-L'appli le retrouve toute seule.
+Nouveautés de la v9.2
+- 30 vidéos refaites, avec les mêmes noms : fessées (séance « impact » et gestes
+  « tape sur les fesses »), séance douce, à genoux, domination douce. La tape est
+  franche, par-dessus les vêtements, sans caresse. Tout le monde est habillé.
+  Yann est seul à l'image et reconnaissable (casquette, veste en tweed).
+- Les moments intimes du travail (toilettes, vestiaire, bureau, accueil, réserve)
+  jouent la bonne vidéo, même en saisie libre. Avec un témoin dans la pièce, la
+  réponse est « pas ici » et aucune vidéo ne démarre.
+- Le soir, au coin fumeur, le décor de la vidéo correspond au lieu.
+- Dix répliques corrigées (tutoiement / vouvoiement) dans les clips du travail.
+- Mise à jour du pack : l'appli reconnaît maintenant les vidéos périmées. Si tu
+  as déjà le pack de la v9.0, elle ne télécharge que la partie 5 et remplace les
+  30 anciens clips. Les parties à jour ne sont pas retéléchargées.
 
 1) INSTALLER L'APK SUR UN SAMSUNG
-- Télécharger O-Gayot-v9.1.apk (lien GitHub), puis l'ouvrir depuis « Mes fichiers »
+- Télécharger O-Gayot-v9.2.apk (lien GitHub), puis l'ouvrir depuis « Mes fichiers »
   (ou Chrome → Téléchargements).
 - Si Android le demande : autoriser « Installer des applis inconnues » pour
   Chrome / Mes fichiers. Si « Auto Blocker » (Paramètres → Sécurité et
   confidentialité) est activé, le désactiver le temps de l'installation.
 - Play Protect ou Chrome peut afficher « appli non vérifiée » : « Plus de
   détails » → « Installer quand même ».
-- Le jeu se lance en paysage, plein écran.
-- Sauvegardes : gardées dans l'appli. Elles disparaissent seulement si on
-  désinstalle l'appli ou si on vide ses données. Ne désinstalle pas la v9.0
-  (ni la v8.2) avant : installe la v9.1 par-dessus.
+- Ne désinstalle pas la version précédente avant : installe la v9.2 par-dessus.
 
-2) PACK DE VIDÉOS (le même qu'en v9.0, pas de nouveau téléchargement)
-- Si le pack est déjà installé : rien à faire.
-- Sinon, dans le jeu : Carnet → Paramètres → « Pack de vidéos » →
-  « Télécharger le pack ». Wi-Fi conseillé. L'appli va chercher les fichiers
-  sur la page de la v9.0 (le pack n'a pas été recopié ici).
-- Si tu avais le pack de la v8.2 seulement : le jeu ne télécharge que la
-  partie 4 (environ 94 Mo). Sinon, tout le pack (environ 476 Mo).
-- Liens directs, inchangés :
+2) PACK DE VIDÉOS (5 parties)
+- Dans le jeu : Carnet → Paramètres → « Pack de vidéos » → « Télécharger le pack »
+  (ou « Mettre à jour »). Wi-Fi conseillé.
+- Si tu as déjà le pack de la v9.0 : seulement la partie 5, environ 27,7 Mo.
+- Si tu avais seulement le pack de la v8.2 : parties 4 et 5, environ 121,6 Mo.
+- Sans pack : tout le pack, environ 504 Mo.
+- Tant qu'un des 30 clips n'est pas remplacé, le jeu n'affiche pas l'ancien clip :
+  il montre l'animation du jeu à la place.
+- Liens directs :
   https://github.com/Yanndom61/o-gayot-v8-livraison/releases/download/v9.0/o-gayot-v8-videos-1.zip
   https://github.com/Yanndom61/o-gayot-v8-livraison/releases/download/v9.0/o-gayot-v8-videos-2.zip
   https://github.com/Yanndom61/o-gayot-v8-livraison/releases/download/v9.0/o-gayot-v8-videos-3.zip
   https://github.com/Yanndom61/o-gayot-v8-livraison/releases/download/v9.0/o-gayot-v9-videos-4.zip
-- Sans le pack, le jeu reste jouable avec les clips clés et les cinématiques animées.
+  https://github.com/Yanndom61/o-gayot-v8-livraison/releases/download/v9.2/o-gayot-v9-videos-5.zip
+  (les parties 1 à 4 restent sur la page de la v9.0, elles n'ont pas été recopiées.)
 
 3) LIMITES
+- Sur quelques plans, le visage de Yann sort du cadre pendant environ 1 à 3 secondes
+  (tapes et fessées), il redevient visible ensuite.
 - IA multithread : il faut une WebView Android récente (mise à jour via le
   Play Store). Sinon, l'IA tourne sur un seul cœur (plus lente).
 - APK « debug » : il s'installe hors Play Store, mais n'est pas publiable tel quel.
